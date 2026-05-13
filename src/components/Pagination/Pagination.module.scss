@@ -1,0 +1,124 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.pageBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--bg-white);
+  color: var(--text);
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all $transition;
+
+  &:hover:not(.disabled):not(.active) {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+
+  &.active {
+    background: #9b1b30;
+    border: 2px solid #fff;
+    color: #fff;
+    font-weight: 700;
+    cursor: default;
+  }
+
+  &.disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  [data-theme='dark'] & {
+    background: #1a1a1a;
+    border-color: #444;
+    color: #ccc;
+
+    &:hover:not(.disabled):not(.active) {
+      border-color: #aaa;
+      color: #fff;
+    }
+
+    &.active {
+      background: #0a0a0a;
+      border: 2px solid #fff;
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+}
+
+.navBtn {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  padding: 0 12px;
+}
+
+.dots {
+  padding: 0 4px;
+  color: var(--text-secondary);
+  font-size: 14px;
+
+  [data-theme='dark'] & {
+    color: #777;
+  }
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+
+  [data-theme='dark'] & {
+    color: #aaa;
+  }
+
+  select {
+    padding: 4px 8px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    background: var(--bg-white);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+
+    [data-theme='dark'] & {
+      background: #1a1a1a;
+      border-color: #444;
+      color: #ccc;
+    }
+  }
+}
+
+.count {
+  color: var(--text-secondary);
+  font-size: 12px;
+
+  [data-theme='dark'] & {
+    color: #888;
+  }
+}
+

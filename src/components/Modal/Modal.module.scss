@@ -1,0 +1,83 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 24px;
+  min-width: 300px;
+  max-width: 400px;
+
+  [data-theme='dark'] & {
+    background: var(--bg-white-dark);
+    border-color: var(--border-dark);
+  }
+}
+
+.title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.message {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.cancelBtn {
+  padding: 8px 20px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: all $transition;
+
+  &:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+
+  [data-theme='dark'] & {
+    border-color: var(--border-dark);
+    color: var(--text-dark);
+  }
+}
+
+.confirmBtn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 2px;
+  background: var(--danger);
+  color: white;
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  cursor: pointer;
+  transition: all $transition;
+
+  &:hover {
+    background: var(--danger-hover);
+  }
+}

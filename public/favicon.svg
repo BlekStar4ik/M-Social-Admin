@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" shape-rendering="geometricPrecision">
+  <defs>
+    <style type="text/css">
+      .letter {
+        fill: #e53935;
+        font-family: 'Jost', 'Segoe UI', sans-serif;
+        font-weight: 900;
+        font-size: 96px;
+      }
+    </style>
+  </defs>
+  <rect width="128" height="128" fill="none" />
+  <text x="50%" y="72%" text-anchor="middle" class="letter">M</text>
+</svg>

@@ -1,0 +1,112 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 56px); // Вычитаем высоту хедера
+  background: var(--bg);
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: 2px; // Делаем углы более острыми как в админке
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+
+  [data-theme='dark'] & {
+    background: #111;
+    border-color: #333;
+  }
+}
+
+.title {
+  font-family: 'Furore', sans-serif;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 32px;
+  color: var(--primary);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  label {
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  input {
+    height: 44px;
+    padding: 0 14px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    color: var(--text);
+    font-family: 'Jost', sans-serif;
+    font-size: 15px;
+    transition: border-color 0.2s ease;
+
+    &:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    &::placeholder {
+      color: var(--border);
+      opacity: 0.6;
+    }
+
+    [data-theme='dark'] & {
+      border-color: #333;
+      &:focus { border-color: var(--primary); }
+    }
+  }
+}
+
+.btn {
+  height: 48px;
+  margin-top: 10px;
+  background: var(--primary);
+  color: #fff; // Белый текст для светлой темы
+  border: none;
+  border-radius: 2px;
+  font-family: 'Furore', sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+  }
+
+  /* Специфичные стили для темной темы */
+  [data-theme='dark'] & {
+    color: #000; // Черный текст в темной теме
+    
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}

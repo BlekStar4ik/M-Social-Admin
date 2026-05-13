@@ -1,0 +1,49 @@
+$sidebar-width: 260px;
+$collapsed-width: 40px;
+$header-height: 56px;
+
+.layout {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+
+.content {
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+
+
+.withHeader {
+  padding-top: $header-height;
+}
+
+
+.sidebarOpen {
+  margin-left: $sidebar-width;
+}
+
+
+.sidebarCollapsed {
+  margin-left: $collapsed-width;
+}
+
+
+@media (max-width: 767px) {
+  .sidebarOpen,
+  .sidebarCollapsed {
+    margin-left: 0 !important;
+  }
+}
+
+.main {
+  min-height: calc(100vh - $header-height);
+}
+
+.pageContent {
+  padding: 24px 32px;
+
+  @media (max-width: 767px) {
+    padding: 16px;
+  }
+}
